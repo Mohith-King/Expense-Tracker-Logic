@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="main">
+      <div class="logo">
+        <div class="lbg">
+          <i class="ri-wallet-line"></i>
+        </div>
+      </div>
+      <div class="heading">
+        <h1>Money Flow</h1>
+        <p>Master your finances with style</p>
+      </div>
+
+      <div class="category">
+        <div class="tincome">
+          <div class="text">
+            <h4>Total income</h4>
+            <div class="setText">
+              <span>$</span>
+              <h2 id="tincometext">0.00</h2>
+            </div>
+          </div>
+          <div class="tlogo1">
+            <i class="ri-arrow-right-up-long-fill"></i>
+          </div>
+        </div>
+        <div class="texpenses">
+          <div class="text">
+            <h4>Total Expenses</h4>
+            <div class="setText">
+              <span>$</span>
+              <h2 id="expensestext">0.00</h2>
+            </div>
+          </div>
+          <div class="tlogo2">
+            <i class="ri-arrow-right-down-long-line"></i>
+          </div>
+        </div>
+        <div class="netbalance">
+          <div class="text">
+            <h4>Total Spends</h4>
+            <div class="setText">
+              <span>$</span>
+              <h2 id="totalspends">0.00</h2>
+            </div>
+          </div>
+          <div class="tlogo3">
+            <i class="ri-exchange-dollar-line"></i>
+          </div>
+        </div>
+      </div>
+      <div class="display">
+        <div class="formcontainer">
+          <div class="top">
+            <div class="pbg">
+              <i class="ri-add-large-line"></i>
+            </div>
+            <h2>Add New Entry</h2>
+          </div>
+          <div class="entry">
+            <h3>Entry type</h3>
+            <div class="entrycontainer">
+              <div class="left">
+                <button class="type-btn" data-type="expense">Expense</button>
+                <i class="ri-arrow-right-down-long-line"></i>
+              </div>
+              <div class="right">
+                <button class="type-btn" data-type="income">Income</button>
+                <i class="ri-arrow-right-up-long-fill"></i>
+              </div>
+            </div>
+          </div>
+          <div class="desc">
+            <h3>Description</h3>
+            <input type="text" id="descinp" placeholder="What's this for?" />
+          </div>
+          <div class="amount">
+            <h3>Amount</h3>
+            <input id="amountinp" type="number" placeholder="$  0.00" />
+          </div>
+          <div class="category1">
+            <h3>Category</h3>
+            <div class="options">
+              <select id="categoryop">
+                <option selected disabled>Select</option>
+                <option value="Food">Food</option>
+                <option value="Clothes">Clothes</option>
+                <option value="Rent">Rent</option>
+                <option value="Emi">Emi</option>
+                <option value="Emi">Salary</option>
+              </select>
+            </div>
+          </div>
+          <button id="sbtn" type="submit">Submit</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
